@@ -1,6 +1,6 @@
-package com.leogouchon.hubscore.squash_match_service.specification;
+package com.leogouchon.squashhub.squash_match_service.specification;
 
-import com.leogouchon.hubscore.squash_match_service.entity.SquashMatches;
+import com.leogouchon.squashhub.squash_match_service.entity.SquashMatches;
 import org.springframework.data.jpa.domain.Specification;
 import jakarta.persistence.criteria.*;
 

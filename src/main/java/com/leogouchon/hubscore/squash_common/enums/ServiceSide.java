@@ -1,4 +1,4 @@
-package com.leogouchon.hubscore.squash_common.enums;
+package com.leogouchon.squashhub.squash_common.enums;
 
 public enum ServiceSide {
     L, R

@@ -1,9 +1,9 @@
-package com.leogouchon.hubscore.squash_match_service.controller;
+package com.leogouchon.squashhub.squash_match_service.controller;
 
-import com.leogouchon.hubscore.common.dto.PaginatedResponseDTO;
-import com.leogouchon.hubscore.squash_match_service.dto.*;
-import com.leogouchon.hubscore.squash_match_service.entity.SquashMatches;
-import com.leogouchon.hubscore.squash_match_service.service.SquashMatchService;
+import com.leogouchon.squashhub.common.dto.PaginatedResponseDTO;
+import com.leogouchon.squashhub.squash_match_service.dto.*;
+import com.leogouchon.squashhub.squash_match_service.entity.SquashMatches;
+import com.leogouchon.squashhub.squash_match_service.service.SquashMatchService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.media.Content;
 import io.swagger.v3.oas.annotations.media.Schema;

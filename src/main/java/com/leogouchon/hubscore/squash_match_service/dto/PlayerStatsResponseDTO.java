@@ -1,6 +1,6 @@
-package com.leogouchon.hubscore.squash_match_service.dto;
+package com.leogouchon.squashhub.squash_match_service.dto;
 
-import com.leogouchon.hubscore.player_service.entity.Players;
+import com.leogouchon.squashhub.player_service.entity.Players;
 
 import java.util.List;
 

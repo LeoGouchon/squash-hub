@@ -1,3 +1,3 @@
-package com.leogouchon.hubscore.user_service.entity;
+package com.leogouchon.squashhub.user_service.entity;
 
 public enum UserRole {USER, MODERATOR, ADMIN}

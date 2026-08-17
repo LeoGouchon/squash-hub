@@ -1,15 +1,15 @@
-package com.leogouchon.hubscore.squash_match_service.service.impl;
+package com.leogouchon.squashhub.squash_match_service.service.impl;
 
-import com.leogouchon.hubscore.squash_common.type.MatchPoint;
-import com.leogouchon.hubscore.squash_match_service.dto.*;
-import com.leogouchon.hubscore.squash_match_service.entity.SquashMatches;
-import com.leogouchon.hubscore.player_service.entity.Players;
-import com.leogouchon.hubscore.squash_match_service.repository.SquashMatchRepository;
-import com.leogouchon.hubscore.squash_match_service.repository.projection.*;
-import com.leogouchon.hubscore.squash_match_service.service.SquashMatchService;
-import com.leogouchon.hubscore.player_service.service.PlayerService;
-import com.leogouchon.hubscore.squash_match_service.specification.MatchSpecifications;
-import com.leogouchon.hubscore.squash_match_service.utils.SessionRankingUtils;
+import com.leogouchon.squashhub.squash_common.type.MatchPoint;
+import com.leogouchon.squashhub.squash_match_service.dto.*;
+import com.leogouchon.squashhub.squash_match_service.entity.SquashMatches;
+import com.leogouchon.squashhub.player_service.entity.Players;
+import com.leogouchon.squashhub.squash_match_service.repository.SquashMatchRepository;
+import com.leogouchon.squashhub.squash_match_service.repository.projection.*;
+import com.leogouchon.squashhub.squash_match_service.service.SquashMatchService;
+import com.leogouchon.squashhub.player_service.service.PlayerService;
+import com.leogouchon.squashhub.squash_match_service.specification.MatchSpecifications;
+import com.leogouchon.squashhub.squash_match_service.utils.SessionRankingUtils;
 import jakarta.persistence.EntityNotFoundException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;

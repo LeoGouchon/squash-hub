@@ -1,6 +1,6 @@
-package com.leogouchon.hubscore.user_service.entity;
+package com.leogouchon.squashhub.user_service.entity;
 
-import com.leogouchon.hubscore.player_service.entity.Players;
+import com.leogouchon.squashhub.player_service.entity.Players;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

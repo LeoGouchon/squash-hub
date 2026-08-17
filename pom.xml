@@ -9,11 +9,11 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.leogouchon</groupId>
-    <artifactId>hubscore</artifactId>
+    <artifactId>squash-hub</artifactId>
     <version>1.3.0</version>
-    <name>hubscore</name>
+    <name>squash-hub</name>
 
-    <description>REST API to save and retrieve score from different activities (squash, kicker)</description>
+    <description>REST API for squash scores and statistics</description>
     <url/>
     <licenses>
         <license/>

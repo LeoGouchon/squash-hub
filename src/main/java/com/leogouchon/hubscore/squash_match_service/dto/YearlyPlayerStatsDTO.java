@@ -1,4 +1,4 @@
-package com.leogouchon.hubscore.squash_match_service.dto;
+package com.leogouchon.squashhub.squash_match_service.dto;
 
 
 import java.util.List;

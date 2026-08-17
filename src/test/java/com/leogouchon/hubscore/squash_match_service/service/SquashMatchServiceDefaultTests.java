@@ -1,9 +1,9 @@
-package com.leogouchon.hubscore.squash_match_service.service;
+package com.leogouchon.squashhub.squash_match_service.service;
 
-import com.leogouchon.hubscore.squash_match_service.dto.BatchSessionResponseDTO;
-import com.leogouchon.hubscore.squash_match_service.repository.SquashMatchRepository;
-import com.leogouchon.hubscore.squash_match_service.repository.projection.SessionMatchProjection;
-import com.leogouchon.hubscore.squash_match_service.service.impl.SquashMatchServiceDefault;
+import com.leogouchon.squashhub.squash_match_service.dto.BatchSessionResponseDTO;
+import com.leogouchon.squashhub.squash_match_service.repository.SquashMatchRepository;
+import com.leogouchon.squashhub.squash_match_service.repository.projection.SessionMatchProjection;
+import com.leogouchon.squashhub.squash_match_service.service.impl.SquashMatchServiceDefault;
 import org.junit.jupiter.api.Test;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

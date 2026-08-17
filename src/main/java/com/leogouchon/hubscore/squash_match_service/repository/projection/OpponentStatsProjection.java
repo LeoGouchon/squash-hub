@@ -1,6 +1,6 @@
-package com.leogouchon.hubscore.squash_match_service.repository.projection;
+package com.leogouchon.squashhub.squash_match_service.repository.projection;
 
-import com.leogouchon.hubscore.squash_match_service.dto.SquashMatchResponseDTO;
+import com.leogouchon.squashhub.squash_match_service.dto.SquashMatchResponseDTO;
 
 import java.util.UUID;
 

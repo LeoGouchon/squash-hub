@@ -1,9 +1,9 @@
-package com.leogouchon.hubscore.squash_match_service.entity;
+package com.leogouchon.squashhub.squash_match_service.entity;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import com.leogouchon.hubscore.player_service.entity.Players;
-import com.leogouchon.hubscore.squash_common.type.MatchPoint;
+import com.leogouchon.squashhub.player_service.entity.Players;
+import com.leogouchon.squashhub.squash_common.type.MatchPoint;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;

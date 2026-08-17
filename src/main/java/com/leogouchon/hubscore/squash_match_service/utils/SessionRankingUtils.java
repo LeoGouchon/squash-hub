@@ -1,9 +1,9 @@
-package com.leogouchon.hubscore.squash_match_service.utils;
+package com.leogouchon.squashhub.squash_match_service.utils;
 
-import com.leogouchon.hubscore.player_service.entity.Players;
-import com.leogouchon.hubscore.squash_common.type.PlayerRank;
-import com.leogouchon.hubscore.squash_match_service.dto.BatchSessionResponseDTO;
-import com.leogouchon.hubscore.squash_match_service.repository.projection.SessionMatchProjection;
+import com.leogouchon.squashhub.player_service.entity.Players;
+import com.leogouchon.squashhub.squash_common.type.PlayerRank;
+import com.leogouchon.squashhub.squash_match_service.dto.BatchSessionResponseDTO;
+import com.leogouchon.squashhub.squash_match_service.repository.projection.SessionMatchProjection;
 
 import java.util.Comparator;
 import java.util.HashMap;

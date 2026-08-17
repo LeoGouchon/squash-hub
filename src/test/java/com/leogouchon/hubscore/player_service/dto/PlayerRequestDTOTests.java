@@ -1,4 +1,4 @@
-package com.leogouchon.hubscore.player_service.dto;
+package com.leogouchon.squashhub.player_service.dto;
 
 import jakarta.validation.Validation;
 import org.junit.jupiter.api.Test;

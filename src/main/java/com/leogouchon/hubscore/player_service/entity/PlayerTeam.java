@@ -1,4 +1,4 @@
-package com.leogouchon.hubscore.player_service.entity;
+package com.leogouchon.squashhub.player_service.entity;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
 import jakarta.persistence.*;

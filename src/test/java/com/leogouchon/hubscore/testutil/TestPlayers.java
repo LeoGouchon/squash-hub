@@ -1,6 +1,6 @@
-package com.leogouchon.hubscore.testutil;
+package com.leogouchon.squashhub.testutil;
 
-import com.leogouchon.hubscore.player_service.entity.Players;
+import com.leogouchon.squashhub.player_service.entity.Players;
 
 import java.util.UUID;
 

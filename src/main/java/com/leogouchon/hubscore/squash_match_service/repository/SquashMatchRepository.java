@@ -1,7 +1,7 @@
-package com.leogouchon.hubscore.squash_match_service.repository;
+package com.leogouchon.squashhub.squash_match_service.repository;
 
-import com.leogouchon.hubscore.squash_match_service.entity.SquashMatches;
-import com.leogouchon.hubscore.squash_match_service.repository.projection.*;
+import com.leogouchon.squashhub.squash_match_service.entity.SquashMatches;
+import com.leogouchon.squashhub.squash_match_service.repository.projection.*;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
