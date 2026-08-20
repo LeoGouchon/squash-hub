@@ -36,9 +36,9 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           script: |
-            cd ~/squash-hub
-            docker compose pull backend
-            docker compose up -d backend
+            cd ~/app
+            docker compose pull squash-backend
+            docker compose up -d squash-backend
             docker image prune -af
 
       - name: Ping the deployed API
