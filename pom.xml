@@ -10,7 +10,7 @@
     </parent>
     <groupId>com.leogouchon</groupId>
     <artifactId>squash-hub</artifactId>
-    <version>1.3.0</version>
+    <version>1.0.0</version>
     <name>squash-hub</name>
 
     <description>REST API for squash scores and statistics</description>
